@@ -1,2 +1,3 @@
 Welcome to the Theta Tau Rush application Wiki!
+
 This will eventually be filled up with more useful information...
